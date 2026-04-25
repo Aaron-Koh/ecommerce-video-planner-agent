@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+._*
+
+# Local Claude/Codex settings
+.claude/settings.local.json
+
+# Runtime outputs
+output/
+temp_images/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency and cache directories
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
